@@ -1,0 +1,23 @@
+{
+  "name": "secureward-data",
+  "version": "1.0.0",
+  "description": "Decentralized P2P patient and ICU bed state prototype using Yjs CRDT, y-webrtc, and SHA-256 audit logging",
+  "main": "bed-sync.js",
+  "scripts": {
+    "test": "node run-test.js"
+  },
+  "keywords": [
+    "p2p",
+    "webrtc",
+    "crdt",
+    "yjs",
+    "healthcare"
+  ],
+  "author": "Fatima Al-Hayajneh, Waad Abu Zaitoun, Razan Al-Laham",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "y-webrtc": "^10.3.0",
+    "yjs": "^13.6.31"
+  }
+}
