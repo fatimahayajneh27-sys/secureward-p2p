@@ -1,0 +1,105 @@
+[
+  {
+    "id": "P-001",
+    "name": "Ahmed Mohammed",
+    "diagnosis": "Hypertension",
+    "department": "Cardiology",
+    "roomNumber": 203,
+    "bedNumber": 5,
+    "bedStatus": "occupied",
+    "createdBy": "Dr. Khaled",
+    "phoneNumber": "N/A",
+    "emergencyContact": {
+      "name": "N/A",
+      "phone": "N/A",
+      "relationship": "N/A"
+    },
+    "allergies": [],
+    "medications": [],
+    "admissionDate": "2026-06-23T22:09:16.357Z",
+    "dischargeDate": null,
+    "insuranceInfo": {
+      "provider": "N/A",
+      "policyNumber": "N/A",
+      "expiryDate": "N/A"
+    },
+    "previousVisits": [],
+    "lastUpdated": "2026-06-23T22:09:16.357Z",
+    "history": []
+  },
+  {
+    "id": "P-002",
+    "name": "Sara Ali",
+    "diagnosis": "Diabetes",
+    "department": "Endocrinology",
+    "roomNumber": 102,
+    "bedNumber": 3,
+    "bedStatus": "occupied",
+    "createdBy": "Dr. Laila",
+    "phoneNumber": "N/A",
+    "emergencyContact": {
+      "name": "N/A",
+      "phone": "N/A",
+      "relationship": "N/A"
+    },
+    "allergies": [],
+    "medications": [],
+    "admissionDate": "2026-06-23T22:09:16.360Z",
+    "dischargeDate": null,
+    "insuranceInfo": {
+      "provider": "N/A",
+      "policyNumber": "N/A",
+      "expiryDate": "N/A"
+    },
+    "previousVisits": [],
+    "lastUpdated": "2026-06-23T22:09:16.360Z",
+    "history": []
+  },
+  {
+    "id": "P-022",
+    "name": "Khaled Mahmoud",
+    "diagnosis": "Severe Migraine",
+    "department": "Neurology",
+    "roomNumber": 401,
+    "bedNumber": 55,
+    "bedStatus": "available",
+    "createdBy": "Dr. Ahmed",
+    "phoneNumber": "N/A",
+    "emergencyContact": {
+      "name": "N/A",
+      "phone": "N/A",
+      "relationship": "N/A"
+    },
+    "allergies": [],
+    "medications": [],
+    "admissionDate": "2026-06-25T15:50:04.730Z",
+    "dischargeDate": "2026-06-25T16:04:16.931Z",
+    "insuranceInfo": {
+      "provider": "N/A",
+      "policyNumber": "N/A",
+      "expiryDate": "N/A"
+    },
+    "previousVisits": [],
+    "lastUpdated": "2026-06-25T16:04:16.931Z",
+    "history": [
+      {
+        "field": "diagnosis",
+        "oldValue": "Migraine",
+        "newValue": "Severe Migraine",
+        "timestamp": "2026-06-25T16:02:03.527Z",
+        "user": "Dr. Marwan",
+        "previousHash": "GENESIS",
+        "hash": "2dac45eb0b5fb52fa1144e9717ce723fe13110d935a43f6104380a4405c4e109"
+      },
+      {
+        "field": "bedStatus",
+        "oldValue": "occupied",
+        "newValue": "available",
+        "timestamp": "2026-06-25T16:04:16.931Z",
+        "user": "Dr. Ahmed",
+        "previousHash": "2dac45eb0b5fb52fa1144e9717ce723fe13110d935a43f6104380a4405c4e109",
+        "hash": "4c6b13ce8c02d0315ecc9c9d36d6b4a018d10bc7c00246bbfb8d58adbe7d54e5"
+      }
+    ]
+  }
+]
